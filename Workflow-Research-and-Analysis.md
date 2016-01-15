@@ -11,7 +11,7 @@ Page preview does not build the menu nor does it include any drafts of other pag
 Complex workflows are not relevant to our audience.
 
 
-## Anecdotal Peer Research
+## Peer Insights
 
 According to content designers who have lived with CMS implementations in the wild, there were a few common findings:
 * The ability to create multiple asynchronous drafts per page generates confused users who cannot locate the version they seek and high abandonment of a large number of drafts. The wrong draft gets published and so on. 
